@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="images/logo.svg">
 <link rel="apple-touch-icon" href="images/logo.svg">
-<title>Access Insights</title>
+<meta name="robots" content="noindex, nofollow">
+<title>Staging mockup — Access Insights</title>
 <meta name="content-version" content="a51da5dbe9f5">
 <meta name="description" content="Access Insights is a research and design agency built by the people who helped write the rules of accessibility, including the chief architect of the ADA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,9 +187,14 @@
   /* why stat band is 3-up; editing UI */
   .metrics.three{grid-template-columns:repeat(3,1fr);max-width:60rem;margin-left:auto;margin-right:auto;}
   @media (max-width:768px){.metrics.three{grid-template-columns:1fr;}}
+
+  .staging-banner{background:#8a5a00;color:#fff;text-align:center;font-size:.85rem;padding:.5rem 1rem;position:relative;z-index:60;}
+  .team-note{max-width:60ch;background:rgba(240,201,106,.12);border-left:3px solid #f0c96a;color:#f0c96a;font-size:.85rem;line-height:1.5;padding:.6rem .9rem;border-radius:4px;}
+  .team-note-inline{display:block;margin-top:.4rem;color:#f0c96a;font-size:.8rem;}
 </style>
 </head>
 <body>
+<div class="staging-banner" role="note">Staging mockup — not the live site. Content from the team’s November 30 snapshot review (Darryl’s edits). Amber notes are open discussion items, not final copy.</div>
 <a class="skip" href="#main">Skip to content</a>
 
 <div id="bg" aria-hidden="true"></div>
@@ -293,10 +299,8 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
     </button>
     <ul class="nav-links" id="navlinks">
-      <li><a href="#why" data-text="Why accessibility">Why accessibility</a></li>
       <li><a href="#pipeline" data-text="How we work">How we work</a></li>
       <li><a href="#current" data-text="Current work">Current work</a></li>
-      <li><a href="#services" data-text="Services">Services</a></li>
       <li><a href="#team" data-text="Team">Team</a></li>
       <li><a href="case-studies/" data-text="Case studies">Case studies</a></li>
     </ul>
@@ -308,21 +312,8 @@
   <section class="split gleft" id="top">
     <div class="gfx" data-gfx="logo" data-mode="cut" role="img" aria-label="Access Insights logo mark"></div>
     <div class="txt stack"><h1 class="h1">Accessibility isn’t a feature. It’s the future.</h1>
-      <p class="bodyL lead">Access Insights is a research and design agency built by the people who helped write the rules of accessibility, including the chief architect of the ADA. We find the human needs that matter most, prove what works in real communities, and design solutions that reach everyone. Your support makes that possible.</p></div>
+      <p class="bodyL lead">Access Insights is an inclusive research and design non-profit organization built by the people who helped write the rules of accessibility, including the chief architect of the ADA.</p></div>
   </section>
-
-  <div class="divider" data-divider></div>
-
-  <section class="center" id="why">
-    <h2 class="h1">The largest overlooked market in the world</h2>
-    <p class="bodyL lead">1.6 billion people, nearly 20% of humanity, live with a significant disability, and as populations age that number is climbing toward 2 billion by 2050. They directly control $2.6 trillion in disposable income. In the U.S. alone, the disability consumer market is now worth $675 billion. Yet most products are still designed as if these people don’t exist.</p>
-    <div class="metrics three">
-      <div class="stat reveal"><div class="stat-n">1.6B+</div><div class="lbl">people worldwide live with disabilities, the world’s largest emerging market <span class="src">(Return on Disability, 2024)</span></div></div>
-      <div class="stat reveal"><div class="stat-n">$2.6T</div><div class="lbl">in disposable income directly controlled by people with disabilities <span class="src">(Return on Disability, 2024)</span></div></div>
-      <div class="stat reveal"><div class="stat-n">$675B</div><div class="lbl">U.S. disability consumer market <span class="src">(Disability:IN / AIR, 2026)</span></div></div>
-    </div>
-    <p class="bodyL lead" style="margin-top:3.5rem;">This is not a niche. Everyone moves in and out of disability across a lifetime: an injury, an aging parent, a loud room, a bright screen, arms full of groceries. Products designed for the edges work better at the center. Curb cuts, captions, voice interfaces, and audiobooks all began as accessibility solutions and became universal ones.</p>
-    </section>
 
   <div class="divider" data-divider></div>
 
@@ -334,6 +325,7 @@
       <div class="feature"><div class="ft">Same budget</div><div class="fd">Accessibility is a design input, not a line item. Built in from the first sketch, it adds insight, not cost.</div></div>
       <div class="feature"><div class="ft">Bigger market</div><div class="fd">Every barrier removed adds customers: people with disabilities, older adults, and everyone in a temporarily limiting situation.</div></div>
       <div class="feature"><div class="ft">Better product</div><div class="fd">Constraints sharpen design. Solutions that work in the hardest cases work brilliantly in the easy ones.</div></div>
+      <p class="team-note">Team note (Darryl): rework this section to shift the focus from cost savings to putting people first. As we all navigate the most significant changes of our lifetime, we need to better understand how people want the future to look, rather than how product teams want the future to look.</p>
     </div>
     <div class="gfx" data-gfx="arrow" data-mode="cut" role="img" aria-label="A three-way signpost, representing early design decisions"></div>
   </section>
@@ -344,7 +336,7 @@
     <div class="gfx" data-gfx="book" data-mode="cut" role="img" aria-label="A stack of books, representing research"></div>
     <div class="txt stack">
       <h2 class="h1">From unmet need to scaled impact</h2>
-      <p class="bodyL lead">We find the strongest unmet needs among people with disabilities and older adults, test solutions where people actually live, and connect what works to the partners who can scale it.</p>
+      <p class="bodyL lead">The strongest unmet needs are among people with disabilities and older adults. We do our research and test our solutions where people live, connecting what works to the partners who can scale it.</p>
       <div class="feature"><div class="ft">1. Find the needs</div><div class="fd">Ethnographic research surfaces lived barriers, workarounds, and trust signals. That is evidence of what actually matters, not what teams assume matters.</div></div>
       <div class="feature"><div class="ft">2. Test where people live</div><div class="fd">Our Living Labs, collaborations with independent and assisted living communities, put prototypes into real daily life, with resident, staff, and leadership voices heard together.</div></div>
       <div class="feature"><div class="ft">3. Activate partners</div><div class="fd">Validated solutions connect to organizations with the reach, sites, and capacity to deliver them to the people who need them.</div></div>
@@ -356,50 +348,23 @@
 
   <section class="split gright" id="current">
     <div class="txt stack">
-      <h2 class="h1">Building durable accessibility infrastructure</h2>
-      <p class="bodyL lead">Access Insights is completing our first Living Lab pilot, advancing two open projects, and building research methods, community, and partnerships designed to last. We work alongside mission-aligned organizations and people who want this kind of infrastructure to exist.</p>
-      <p class="bodyS" style="max-width:60ch;">Our team spent decades inside one of the world’s largest technology companies learning how ideas become products. We now apply that experience exclusively to disability, aging, and human variability, combining policy authority at the level of the ADA, deep ethnographic research, and shipped product engineering in one room.</p>
-      <div class="feature"><div class="ft">First Living Lab pilot</div><div class="fd">Completing our first Living Lab pilot, with published findings.</div></div>
-      <div class="feature"><div class="ft">UnisonOS &amp; Virtual Lex</div><div class="fd">Continued development of our two open projects, moving from validated need toward real-world use.</div></div>
-      <div class="feature"><div class="ft">Durable infrastructure</div><div class="fd">Research methods, community, and partnerships that persist beyond any single grant.</div></div>
+      <h2 class="h1">Building inclusive research infrastructure</h2>
+      <p class="bodyL lead">Our team spent decades inside one of the world’s largest technology companies learning how ideas become products. We now apply that experience exclusively to disability, aging, and human variability, combining policy authority at the level of the ADA, deep ethnographic research, and shipped product engineering in one room.</p>
+      <div class="feature"><div class="ft">First Living Lab pilot</div><div class="fd">Completing our first Living Lab pilot, with published findings. <span class="team-note-inline">Team note: be more general about Living Labs here.</span></div></div>
+      <div class="feature"><div class="ft">UnisonOS &amp; Virtual Lex</div><div class="fd">Continued development of our two open projects, moving from validated need toward real-world use. <span class="team-note-inline">Team note: add Goalball and possibly the leg bag here.</span></div></div>
+      <div class="feature"><div class="ft">Inclusive research infrastructure</div><div class="fd">Research methods, community, and partnerships that persist beyond any single grant.</div></div>
       <div class="feature"><div class="ft">A repeatable model</div><div class="fd">A demonstration that accessible design is a repeatable process any organization can adopt.</div></div>
     </div>
     <div class="gfx" data-gfx="figure" data-mode="cut" role="img" aria-label="A worker laying a brick foundation, representing building infrastructure"></div>
   </section>
 
-  <div class="divider" data-divider></div>
 
-  <section class="center" id="services">
-    <h2 class="h1">Bring us any product. We’ll make it work for more people.</h2>
-    <p class="bodyL lead">We take on client work across any industry: software, hardware, services, environments. Whatever you’re building, we add the research depth and design discipline that opens it to the widest possible audience, on a traditional timeline and budget.</p>
-    <div class="cards">
-      <div class="card"><div class="ct h2">Ethnographic and user research</div><div class="cd bodyS">Fieldwork with real users in real contexts, including populations most agencies never reach, to find the needs worth building for.</div></div>
-      <div class="card"><div class="ct h2">Inclusive interaction and visual design</div><div class="cd bodyS">Product and service design where accessibility drives the concept, not the compliance review. More than 30 years of shipped work, from communication systems to mixed reality.</div></div>
-      <div class="card"><div class="ct h2">Accessibility strategy and policy guidance</div><div class="cd bodyS">Standards, ADA, and international policy expertise from the people who helped write it, applied to your roadmap rather than recited at it.</div></div>
-      <div class="card"><div class="ct h2">Prototyping and validation</div><div class="cd bodyS">Prototypes informed by engineering judgment and tested in our Living Labs and with our research community before you invest in scale.</div></div>
-    </div>
-    <a class="btn" href="mailto:hello@accessinsights.net?subject=Tell%20us%20what%20you%27re%20building">Tell us what you’re building</a>
-  </section>
-
-  <div class="divider" data-divider></div>
-
-  <section class="split gleft" id="trust">
-    <div class="gfx" data-gfx="ribbon" data-mode="cut" role="img" aria-label="An award ribbon, representing trust and accountability"></div>
-    <div class="txt stack">
-      <h2 class="h1">Built around trust, participation, and impact</h2>
-      <p class="bodyL lead">Research with disabled and older communities carries real responsibility. We design programs that respect participants, protect information, and create value for everyone involved.</p>
-      <div class="feature"><div class="ft">Voluntary</div><div class="fd">Participation is always voluntary, with consent at every step.</div></div>
-      <div class="feature"><div class="ft">Private</div><div class="fd">Consent and privacy are top priorities, with retention and deletion built in. We do not sell participant data.</div></div>
-      <div class="feature"><div class="ft">Accessible</div><div class="fd">Accessibility is built into the research experience itself, not bolted on.</div></div>
-      <div class="feature"><div class="ft">Accountable</div><div class="fd">Clear governance and auditability, so contributions and outcomes are understood.</div></div>
-    </div>
-  </section>
 
   <div class="divider" data-divider></div>
 
   <!-- PEOPLE - white overlay ends after this section -->
   <section class="center" id="team" data-people>
-    <h2 class="h1">Genuine expertise in accessibility is rare. Expertise at this depth is rarer still.</h2>
+    <h2 class="h1">Genuine expertise in accessibility is rare.</h2>
     <p class="bodyL lead">We came together after decades at Intel Corporation: researchers, designers, engineers, and disability rights pioneers, including the chief architect of the ADA. We have shaped the laws millions rely on and the tools billions use. Several of us bring lived experience of disability to every project we touch.</p>
     <div class="team">
       <div class="bio linked"><a class="plink" href="profiles/darryl-adams/"><img class="headshot" src="images/team/darryl.png" alt="Darryl Adams" loading="lazy"><div class="h2">Darryl Adams</div></a><div class="role bodyM">Executive Director</div><div class="blurb bodyS">AI &amp; accessibility innovator focused on inclusive access and real-world impact.</div><a class="pmore" href="profiles/darryl-adams/" aria-label="Read Darryl Adams's profile">Read the profile &rarr;</a></div>
@@ -430,7 +395,6 @@
   <section class="center" id="closing">
     <div class="posgfx" data-pos="flag"></div>
     <div class="on-photo stack"><h2 class="h1">Build the future with us</h2>
-      <p class="bodyL lead">Whether you’re an organization that shares our mission, a team with a product to open to more people, or a person whose experience should shape what gets built, there is a place for you here.</p>
       <div class="cta-row">
         <div class="cta-item"><a class="btn" href="https://partner.accessinsights.net/">Work with us</a><p class="bodyS">For organizations and product teams</p></div>
         <div class="cta-item"><a class="btn" href="https://research.accessinsights.net/">Join the community</a><p class="bodyS">For research participants</p></div>
