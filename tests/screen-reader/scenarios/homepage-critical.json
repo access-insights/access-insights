@@ -8,7 +8,12 @@
   "start": {
     "route": "/"
   },
-  "tags": ["public-route", "landmarks", "headings", "read-only"],
+  "tags": [
+    "public-route",
+    "landmarks",
+    "headings",
+    "read-only"
+  ],
   "steps": [
     {
       "id": "reach-main",
@@ -26,27 +31,19 @@
       }
     },
     {
-      "id": "find-market-heading",
-      "action": "next_heading",
-      "expect": {
-        "role": "heading",
-        "nameContains": "largest overlooked market"
-      }
-    },
-    {
       "id": "find-built-in-heading",
       "action": "next_heading",
       "expect": {
         "role": "heading",
-        "nameContains": "Accessibility built in"
+        "nameContains": "Built-in accessibility"
       }
     },
     {
-      "id": "find-impact-heading",
+      "id": "find-tested-solutions-heading",
       "action": "next_heading",
       "expect": {
         "role": "heading",
-        "nameContains": "From unmet need to scaled impact"
+        "nameContains": "Bringing tested solutions to more communities"
       }
     },
     {
@@ -54,23 +51,7 @@
       "action": "next_heading",
       "expect": {
         "role": "heading",
-        "nameContains": "Building durable accessibility infrastructure"
-      }
-    },
-    {
-      "id": "find-services-heading",
-      "action": "next_heading",
-      "expect": {
-        "role": "heading",
-        "nameContains": "Bring us any product"
-      }
-    },
-    {
-      "id": "find-trust-heading",
-      "action": "next_heading",
-      "expect": {
-        "role": "heading",
-        "nameContains": "Built around trust"
+        "nameContains": "Each project makes the next one easier"
       }
     },
     {
@@ -78,7 +59,7 @@
       "action": "next_heading",
       "expect": {
         "role": "heading",
-        "nameContains": "Genuine expertise in accessibility"
+        "nameContains": "The people behind Access Insights"
       }
     },
     {
@@ -87,14 +68,6 @@
       "expect": {
         "role": "heading",
         "nameContains": "By the numbers"
-      }
-    },
-    {
-      "id": "find-community-heading",
-      "action": "next_heading",
-      "expect": {
-        "role": "heading",
-        "nameContains": "Help shape what’s next"
       }
     },
     {
