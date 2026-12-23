@@ -187,6 +187,19 @@
   .metrics.three{grid-template-columns:repeat(3,1fr);max-width:60rem;margin-left:auto;margin-right:auto;}
   @media (max-width:768px){.metrics.three{grid-template-columns:1fr;}}
 
+
+  /* ---- in memory of Lex Frieden ---- */
+  .memorial{padding:5vh 0 0;}
+  .memorial-card{display:grid;grid-template-columns:minmax(140px,220px) 1fr;gap:2.25rem;align-items:center;
+    background:var(--card-fill);border:1px solid var(--card-border);border-radius:16px;padding:2rem 2.25rem;text-align:left;}
+  .memorial-card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:10px;display:block;
+    border:1px solid var(--card-border);}
+  .memorial-card .m-first{font-weight:var(--w-bold);font-size:var(--fs-h2);line-height:var(--lh-h2);}
+  .memorial-card p + p{margin-top:0.9em;}
+  .memorial-card .m-body{font-weight:var(--w-reg);font-size:var(--fs-bs);line-height:1.55;max-width:62ch;}
+  .memorial-card .m-last{font-weight:var(--w-bold);font-size:var(--fs-bs);line-height:1.55;}
+  @media (max-width:640px){.memorial-card{grid-template-columns:1fr;padding:1.5rem;gap:1.25rem;}
+    .memorial-card img{max-width:220px;margin:0 auto;}}
 </style>
 </head>
 <body>
@@ -305,6 +318,18 @@
 
 <main id="main" tabindex="-1">
   <p class="sr-only">Background image: Inside Your Rainbow Panorama at ARoS, where a person in a power wheelchair travels the tinted-glass walkway overlooking the city at sunset.</p>
+  <section class="memorial" id="remembering-lex" aria-label="In memory of Lex Frieden">
+    <div class="memorial-card">
+      <img src="images/team/lex.png" alt="Lex Frieden, in a gray turtleneck and jacket." width="360" height="450">
+      <div>
+        <p class="m-first">We remember our good friend, mentor and colleague, Lex Frieden.</p>
+        <p class="m-body">Lex changed the way people live in America. He demanded his place in it, and in doing so he opened doors for everyone who came after him.</p>
+        <p class="m-body">We will miss his warmth, his generosity and his insight. He was at the center of our team. Access Insights will carry his ideals forward and continue our mission in his honor.</p>
+        <p class="m-last">We miss you, Lex.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="split gleft" id="top">
     <div class="gfx" data-gfx="logo" data-mode="cut" role="img" aria-label="Access Insights logo mark"></div>
     <div class="txt stack"><h1 class="h1">Accessibility isn’t a feature. It’s the future.</h1>
